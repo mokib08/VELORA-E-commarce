@@ -1,0 +1,57 @@
+$ink: #24170f;
+$espresso: #351708;
+$rust: #8b4b2d;
+$cream: #f6f2ec;
+$muted: #82766e;
+$line: #e8e1da;
+
+
+.wishlist-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.text-link{
+    font-size: 18px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 65px 15px 85px;
+    color: $muted;
+}
+
+.empty-state>i {
+    font-size: 40px;
+    color: $rust;
+}
+
+.empty-state h2,
+.empty-state h3 {
+    font-family: 'Lexend';
+    font-weight: 400;
+    color: $ink;
+    font-size: 30px;
+    margin: 15px 0 8px;
+}
+
+.empty-state p {
+    font-size: 18px;
+    margin: 0 auto 25px;
+}
+
+.empty-state .button--dark {
+    min-height: 49px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 0 23px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    font-weight: 500;
+    transition: transform 0.2s, background 0.2s;
+}

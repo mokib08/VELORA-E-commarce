@@ -1,0 +1,183 @@
+$ink: #24170f;
+$espresso: #351708;
+$rust: #8b4b2d;
+$cream: #f6f2ec;
+$muted: #82766e;
+$line: #e8e1da;
+
+
+.inner-page {
+    padding: 0 8% 90px;
+}
+
+.page-banner {
+    text-align: center;
+    background: $cream;
+    margin: 0 -8.7% 55px;
+    padding: 75px 20px 68px;
+}
+
+.page-banner .eyebrow {
+    margin-bottom: 10px;
+}
+
+.page-banner h1 {
+    font-size: clamp(42px, 5vw, 62px);
+    margin-bottom: 10px;
+
+}
+
+.page-banner p {
+    color: $muted;
+    font-size: 18px;
+    margin: 0;
+}
+
+.page-banner--compact {
+    padding: 55px 20px 48px;
+    margin-bottom: 38px;
+}
+
+.page-banner--compact h1 {
+    font-size: 48px;
+}
+
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid $line;
+    padding-bottom: 15px;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 22px;
+}
+
+.filter-tabs button {
+    border: 0;
+    background: none;
+    color: $muted;
+    padding: 7px 0;
+    font-size: 18px;
+}
+
+.filter-tabs button.selected {
+    color: $espresso;
+    border-bottom: 1px solid $rust;
+}
+
+.shop-sort {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    color: $muted;
+    font-size: 18px;
+}
+
+.shop-sort select {
+    border: 1px solid $line;
+    padding: 9px 12px;
+    background: white;
+    color: $ink;
+    outline: 0;
+    font-size: 18px;
+}
+
+
+
+
+
+@media(max-width: 1050px) {
+    .inner-page {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .page-banner {
+        margin-left: -5.6%;
+        margin-right: -5.6%;
+    }
+
+
+}
+
+@media(max-width: 760px) {
+    .product-gallery {
+        grid-template-columns: 58px 1fr;
+        gap: 10px;
+    }
+
+    .product-information h1 {
+        font-size: 32px;
+    }
+
+    .inner-page {
+        padding: 0 5% 65px;
+    }
+
+    .product-detail-page {
+        padding-top: 25px;
+    }
+
+
+    .page-banner {
+        margin: 0 -5.6% 35px;
+        padding: 55px 15px 45px;
+    }
+
+    .page-banner--compact {
+        padding: 40px 15px;
+    }
+
+    .page-banner--compact h1 {
+        font-size: 39px;
+    }
+
+
+     .shop-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .shop-sort {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+}
+
+
+
+@media(max-width:420px) {
+
+    .page-banner p{
+        font-size: 15px;
+    }
+
+    .page-banner .eyebrow{
+        font-size: 10px;
+    }
+
+    .filter-tabs {
+        gap: 14px;
+    }
+
+    .filter-tabs button{
+        font-size: 15px;
+    }
+
+    .shop-sort {
+        font-size: 15px;
+    }
+
+    .shop-sort select {
+        max-width: 170px;
+        font-size: 15px;
+    }
+
+
+}

@@ -14,6 +14,7 @@ const Mainroutes = () => {
   return (
     <Routes>
         <Route path='/' element={<Home /> } />
+        <Route path='/shop' element={<Product /> } />
         <Route path='/product' element={<Product /> } />
         <Route path='/product/:id' element={<ProductDetails /> } />
         <Route path='/product/details/:id' element={<ProductDetails /> } />
