@@ -14,7 +14,7 @@ $line: #e8e1da;
 
 .product-card {
     min-width: 0;
-    
+
 }
 
 .product-card__media {
@@ -107,7 +107,7 @@ $line: #e8e1da;
 
 .product-price {
     font-size: 18px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .product-price del,
@@ -130,18 +130,24 @@ $line: #e8e1da;
 }
 
 
-@media(max-width:760px){
+@media(max-width:760px) {
     .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 27px 12px;
     }
-    .product-card__info .eyebrow{
+
+    .product-card__info .eyebrow {
         font-size: 10px;
     }
 
     .product-card__actions {
         opacity: 1;
         transform: none;
+    }
+
+    .product-price {
+        font-size: 14px;
+        font-weight: 500;
     }
 
     .product-card__actions button,
@@ -151,9 +157,10 @@ $line: #e8e1da;
         font-size: 15px;
     }
 
-    .product-rating{
+    .product-rating {
         font-size: 14px;
     }
+
     .product-name {
         font-size: 15px;
     }
@@ -165,7 +172,7 @@ $line: #e8e1da;
 
 
 
-@media(max-width:420px){
+@media(max-width:420px) {
     .product-grid {
         gap: 25px 9px;
     }
@@ -191,8 +198,8 @@ $line: #e8e1da;
         flex-direction: column;
     }
 
-    .product-card__info .eyebrow{
-        font-size: 11px;
+    .product-card__info .eyebrow {
+        font-size: 10px;
     }
 
     .product-rating {

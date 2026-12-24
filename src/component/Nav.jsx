@@ -53,8 +53,8 @@ const Nav = () => {
                 <div className='main-navigation'>
                     <NavLink to="/" >Home</NavLink>
                     <NavLink to="/product" >Product</NavLink>
-                    <NavLink to="/service" >Service</NavLink>
                     <NavLink to="/about" >About</NavLink>
+                    <NavLink to="/service" >Service</NavLink>
                 </div>
 
                 <div className="header-actions">

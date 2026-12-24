@@ -96,7 +96,7 @@ const Cart = () => {
               </article>
             ))}
 
-            <Link className='text-link' to="/shop">
+            <Link className='text-link text--link' to="/shop">
               <i className="ri-arrow-left-line" /> Continue shopping
             </Link>
           </section>

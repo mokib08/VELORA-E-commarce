@@ -1,0 +1,57 @@
+
+$ink: #24170f;
+$espresso: #351708;
+$rust: #8b4b2d;
+$cream: #f6f2ec;
+$muted: #82766e;
+$line: #e8e1da;
+
+
+.benefits-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px 10%;
+    border-top: 1px solid $line;
+    border-bottom: 1px solid $line;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+
+.benefit>i {
+    color: $rust;
+    font-size: 35px;
+}
+
+.benefit div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.benefit strong {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.benefit span {
+    font-size: 15px;
+    color: $muted;
+}
+
+@media(max-width: 760px) {
+    .benefits-bar {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 27px 8%;
+    }
+
+    .benefit {
+        justify-content: flex-start;
+    }
+}
