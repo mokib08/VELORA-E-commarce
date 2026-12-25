@@ -9,10 +9,16 @@ import About from '../pages/about/About'
 import Service from '../pages/service/Service'
 import OrderSuccess from '../pages/order/OrderSuccess'
 import NotFound from '../pages/NotFound'
+import Login from '../pages/auth/Login'
+import Register from '../pages/auth/Register'
 
 const Mainroutes = () => {
   return (
     <Routes>
+
+        <Route path='/login' element={<Login />} />
+        <Route path='/register' element={<Register />} />
+
         <Route path='/' element={<Home /> } />
         <Route path='/shop' element={<Product /> } />
         <Route path='/product' element={<Product /> } />
