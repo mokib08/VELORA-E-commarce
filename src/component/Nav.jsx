@@ -43,9 +43,9 @@ const Nav = () => {
 
 
                 <Link to="/" className="brand-mark">
-                    <span className="brand-symbol">C</span>
+                    <span className="brand-symbol">V</span>
                     <span>
-                        Clothing<span className="brand-dot">.</span>
+                        VELORA<span className="brand-dot">.</span>
                     </span>
                 </Link>
 
